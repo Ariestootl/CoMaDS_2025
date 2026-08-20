@@ -1,1 +1,1 @@
-# CoMaDS_2025
+# 🔥🔥 Computational Mathematics and Data Science Workshop
